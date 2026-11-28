@@ -4,7 +4,7 @@
 
 # Hi, I'm And ✦
 
-### Senior Product Designer who ships code
+### Product Designer who ships code
 
 5+ years designing complex B2B and B2C products, from research to design systems,<br>
 and now implementing my own UI with Claude Code alongside engineering teams.
