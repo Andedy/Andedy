@@ -5,7 +5,6 @@
 
 <p>
   <a href="https://andrezzaandrade.vercel.app"><img src="https://img.shields.io/badge/Portfolio-andrezzaandrade.vercel.app-111111?style=flat-square" alt="Portfolio"></a>
-  <a href="https://www.linkedin.com/in/SEU-USUARIO"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
   <img src="https://img.shields.io/badge/Based_in-Rio_Grande_do_Sul,_Brazil-555555?style=flat-square" alt="Location">
   <img src="https://img.shields.io/badge/Languages-PT_·_EN-555555?style=flat-square" alt="Languages">
 </p>
