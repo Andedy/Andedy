@@ -20,11 +20,7 @@ and now implementing my own UI with Claude Code alongside engineering teams.
 ## ✦ Now
 
 - 🏦 **Product Designer @ acaso**: end-to-end on the onboarding platform of a major digital bank. Discovery, usability testing, UI and front-end implementation, with daily PRs.
-- 🛒 **Product Designer @ MORE**: in-store service platform (web + tablet) for a retail bank.
-- 🚀 **Co-founder @ baah**: technology and digital strategy studio.
 - 🎓 **Professor @ ULBRA**: UX/UI Design and Software Engineering Processes.
-
-**Previously:** Product Designer on Seeker (B3 ecosystem · Neoway), a B2B compliance and fraud-prevention platform with a conversational AI agent.
 
 ## ✦ How I work
 
