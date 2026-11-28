@@ -56,9 +56,3 @@ Problem framing → Figma / Figma Make → AI prototyping → Claude Code + Figm
 </a>
 
 **[uniDrive](https://github.com/Andedy/uniDriveAlpha)**: university carpool app. Concept, UI and Flutter build (academic project, ULBRA).
-
-<br>
-
-<div align="center">
-<sub>Open to Senior / Mid Product Designer roles · remote, async, English-first teams · PT · EN</sub>
-</div>
