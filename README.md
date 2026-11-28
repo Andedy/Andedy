@@ -20,7 +20,7 @@ and now implementing my own UI with Claude Code alongside engineering teams.
 ## ✦ Now
 
 - 🏦 **Product Designer @ acaso**: end-to-end on the onboarding platform of a major digital bank. Discovery, usability testing, UI and front-end implementation, with daily PRs.
-- 🎓 **Professor @ ULBRA**: UX/UI Design and Software Engineering Processes.
+- 🎓 **Professora @ ULBRA**: UX/UI Design and Software Engineering Processes.
 
 ## ✦ How I work
 
